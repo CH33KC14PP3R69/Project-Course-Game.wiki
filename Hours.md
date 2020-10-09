@@ -21,6 +21,9 @@
 | Oliver | Master | 7.9.2020 | 5h | Planning |
 | Oliver | Master | 8.9.2020 | 5h | Planning |
 | Oliver | Master | 9.9.2020 | 5h | Planning |
+| Oliver | Master | 14.9.2020 | 6h | Lesson |
+| Oliver | Master |
+| Oliver | Master |
 | Oliver | Master | 3.10.2020 | 4h | Masi model, Masi texture, collider, etc |
 | Oliver | Master | 8.10.2020 | 4h | Follow script, Game playable, Scene manager |
 | Oliver | Master | 9.10.2020 | 6h | Lesson |
