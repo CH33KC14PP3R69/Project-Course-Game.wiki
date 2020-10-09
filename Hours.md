@@ -16,7 +16,8 @@
 | Leevi | Designer| 28.9.2020 | 6h | Lesson |
 
 
-
+| Name | Role | Date | Hours | What did you do? |
+| ------- | ------- | ------- | ------- | ------- |
 | Oliver | Master | 3.10.2020 | 4h | Masi model, collider, etc |
 | Oliver | Master | 8.10.2020 | 4h | Follow script, Game playable, Scene manager |
 | Oliver | Master | 9.10.2020 | 6h | Lesson |
