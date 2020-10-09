@@ -14,3 +14,9 @@
 | Leevi | Designer| 20.9.2020 | 0.1h | NavMeshes |
 | Leevi | Designer| 21.9.2020 | 6h | Lesson |
 | Leevi | Designer| 28.9.2020 | 6h | Lesson |
+
+
+
+| Oliver | Master | 3.10.2020 | 4h | Masi model, collider, etc |
+| Oliver | Master | 8.10.2020 | 4h | Follow script, Game playable, Scene manager |
+| Oliver | Master | 9.10.2020 | 6h | Lesson |
