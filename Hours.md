@@ -21,3 +21,22 @@
 | Oliver | Master | 3.10.2020 | 4h | Masi model, Masi texture, collider, etc |
 | Oliver | Master | 8.10.2020 | 4h | Follow script, Game playable, Scene manager |
 | Oliver | Master | 9.10.2020 | 6h | Lesson |
+
+| Name | Role | Date | Hours | What did you do? |
+| ------- | ------- | ------- | ------- | ------- |
+| Jarkko| Programmer| 7.9.2020 | 5h | Planning |
+| Jarkko| Programmer| 8.9.2020 | 5h | Planning |
+| Jarkko| Programmer| 9.9.2020 | 5h | Planning |
+| Jarkko| Programmer| 10.9.2020 | 4h | tried to get the fps builder working |
+| Jarkko| Programmer| 11.9.2020 | 3h | tried to get the fps builder workingx2 |
+| Jarkko| Programmer| 12.9.2020 | 5h | got the fps builder thingy finally working |
+| Jarkko| Programmer| 14.9.2020 | 6h | Made the character |
+| Jarkko| Programmer| 16.9.2020 | 6h | Animations for the character and weapon |
+| Jarkko| Programmer| 18.9.2020 | 5h | Gun does damage and enemies have hp(they can die now sheesh)|
+| Jarkko| Programmer| 22.9.2020 | 4h | Enemies do damage and you regen hp  |
+
+
+
+
+
+
