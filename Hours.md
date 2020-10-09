@@ -37,10 +37,15 @@
 | Jarkko| Programmer| 10.9.2020 | 4h | tried to get the fps builder working |
 | Jarkko| Programmer| 11.9.2020 | 3h | tried to get the fps builder workingx2 |
 | Jarkko| Programmer| 12.9.2020 | 5h | got the fps builder thingy finally working |
-| Jarkko| Programmer| 14.9.2020 | 6h | Made the character |
+| Jarkko| Programmer| 13.9.2020 | 6h | Made the character |
+| Jarkko| Programmer| 14.9.2020 | 6h | Lesson |
+| Jarkko| Programmer| 15.9.2020 | 6h | Lesson |
 | Jarkko| Programmer| 16.9.2020 | 6h | Animations for the character and weapon |
 | Jarkko| Programmer| 18.9.2020 | 5h | Gun does damage and enemies have hp(they can die now sheesh)|
+| Jarkko| Programmer| 21.9.2020 | 6h | Lesson |
 | Jarkko| Programmer| 22.9.2020 | 4h | Enemies do damage and you regen hp  |
+| Jarkko| Programmer| 28.9.2020 | 6h | Lesson |
+| Jarkko| Programmer| 29.10.2020 | 6h | Lesson |
 
 
 
