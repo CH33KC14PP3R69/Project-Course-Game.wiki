@@ -45,7 +45,7 @@
 | Jarkko| Programmer| 21.9.2020 | 6h | Lesson |
 | Jarkko| Programmer| 22.9.2020 | 4h | Enemies do damage and you regen hp  |
 | Jarkko| Programmer| 28.9.2020 | 6h | Lesson |
-| Jarkko| Programmer| 29.10.2020 | 6h | Lesson |
+| Jarkko| Programmer| 9.10.2020 | 6h | Lesson |
 
 
 
