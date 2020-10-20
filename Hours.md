@@ -48,21 +48,21 @@
 | Jarkko| Programmer| 9.10.2020 | 6h | Lesson |
 
 | Name | Role | Date | Hours | What did you do? |
-| Oona |Designer|7.9.2020 | 5h | Planning |
-|Oona| Designer| 8.9.2020 | 5h | Planning |
+| ------- | ------- | ------- | ------- | ------- |
+| Oona| Designer| 7.9.2020 | 5h | Planning |
+| Oona| Designer| 8.9.2020 | 5h | Planning |
 | Oona| Designer| 9.9.2020 | 5h | Planning |
-| Oona|Designer | 14.9.2020 | 6h | Lesson |
-| Oona| Designer| 15.9.2020 | 6h | Lesson |
-| Oona |Designer|16.9.2020 | 2h | Weapons |
-| Oona |Designer|21.9.2020 | 6h | Lesson |
-|Oona| Designer| 25.9.2020 | 3h | UI |
-|Oona| Designer| 28.9.2020 | 6h | Lesson |
+| Oona| Designer| 16.9.2020 | 2h | Weapons |
+| Oona| Designer| 25.9.2020 | 3h | UI |
 | Oona| Designer| 28.9.2020 | 5h | Main Menu |
 | Oona| Designer| 30.9.2020 | 5h | Main Menu |
 | Oona| Designer| 5.10.2020 | 1h | Main Menu |
 | Oona| Designer| 5.10.2020 | 4h | Pitch Deck |
 | Oona| Designer| 7.10.2020 | 1h | Pitch Deck |
 | Oona| Designer| 8.10.2020 | 3h | Pitch Deck |
+| Oona| Designer| 19.10.2020 | 4h | Pitch Deck |
+| Oona| Designer| 20.10.2020 | 2h | Pitch Deck |
+
 
 
 
